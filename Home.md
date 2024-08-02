@@ -14,4 +14,5 @@ Ground Rule
 ## Library
 
 ### 선정 이유
-[QR 스캔 기능](https://medium.com/readytowork-org/implementing-a-qr-code-scanner-in-react-4c8f4e3c6f2e)
+[QR 스캔 기능](https://medium.com/readytowork-org/implementing-a-qr-code-scanner-in-react-4c8f4e3c6f2e)<br/>
+[react-qr-scanner](https://www.npmjs.com/package/react-qr-scanner?activeTab=readme)
