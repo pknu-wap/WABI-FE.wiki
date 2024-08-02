@@ -24,5 +24,5 @@
 - js를 쓰다가 ts로 변환하기에는 어렵다
 
 ### 버전
-nodejs : <code> </code>
-npm : <code> </code>
+nodejs : <code>v22.2.0 </code>
+npm : <code>v10.7.0 </code>
