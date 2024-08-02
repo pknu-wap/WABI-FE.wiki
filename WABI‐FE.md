@@ -1,0 +1,17 @@
+### 🏠Home
+- [와비 그라운드 룰](Home)
+
+
+### 🖼FE
+- [와비 Git 전략](https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-Git-%EC%A0%84%EB%9E%B5)
+- [와비 코드 컨벤션](https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+### 📚기술 스택
+- [기술 스택 선택 및 이유](https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-%EC%96%B8%EC%96%B4-%EB%B0%8F-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%84%A0%EC%A0%95)
+
+
+### 💬회의록
+- [킥 오프 회의](https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-24.08.02-%ED%82%A5%EC%98%A4%ED%94%84-%ED%9A%8C%EC%9D%98)
+
+
+### 😖트러블 슈팅
