@@ -62,6 +62,8 @@ P5: 그냥 사소한 의견입니다 (Approve)]
 ![image](https://github.com/user-attachments/assets/36a1a695-e608-4231-af1f-3ee9cb8a415e)
 
 
+
+### PR 규칙
 ```
 PR 타입(하나 이상의 PR 타입을 선택해주세요)
  기능 추가 ✨
