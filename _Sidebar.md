@@ -17,7 +17,7 @@
 
   <h2>💬 회의록</h2>
   <ul>
-    <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-24.08.02-%ED%82%A5%EC%98%A4%ED%94%84-%ED%9A%8C%EC%9D%98">킥 오프 회의</a></li>
+    <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-24.08.02-%ED%82%A5%EC%98%A4%ED%94%84-%ED%9A%8C%EC%9D%98">[FE] 24.08.02 킥오프 회의</a></li>
   </ul>
 
   <h2>😖 트러블 슈팅</h2>
