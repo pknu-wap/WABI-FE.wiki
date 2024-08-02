@@ -6,8 +6,8 @@
 
   <h2>🖼 FE</h2>
   <ul>
-    <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-Git-%EC%A0%84%EB%9E%B5">와비 Git 전략</a></li>
-    <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">와비 코드 컨벤션</a></li>
+    <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-Git-%EC%A0%84%EB%9E%B5">[FE] Git 전략</a></li>
+    <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">[FE] 코드 컨벤션</a></li>
   </ul>
 
   <h2>📚 기술 스택</h2>
