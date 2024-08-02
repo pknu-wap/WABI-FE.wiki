@@ -12,7 +12,7 @@
 
   <h2>📚 기술 스택</h2>
   <ul>
-    <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-%EC%96%B8%EC%96%B4-%EB%B0%8F-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%84%A0%EC%A0%95">기술 스택 선택 및 이유</a></li>
+    <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-%EC%96%B8%EC%96%B4-%EB%B0%8F-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%84%A0%EC%A0%95">[FE] 언어 및 라이브러리 선정</a></li>
   </ul>
 
   <h2>💬 회의록</h2>
