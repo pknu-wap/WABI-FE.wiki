@@ -18,8 +18,8 @@
   <h2>💬 회의록</h2>
   <ul>
     <li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-24%E2%80%9008%E2%80%9002-%ED%82%A5%EC%98%A4%ED%94%84-%ED%9A%8C%EC%9D%98">[FE] 24-08-02 킥오프 회의</a></li>
-<li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-24%E2%80%9008%E2%80%9009-2%EC%B0%A8-%ED%9A%8C%EC%9D%98">[FE] 24-08-09 2일차 회의</a></li>
-<li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-24%E2%80%9008%E2%80%9015-3%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98">[FE] 24-08-15 3일차 회의</a></li>
+<li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-24%E2%80%9008%E2%80%9009-2%EC%B0%A8-%ED%9A%8C%EC%9D%98">[FE] 24-08-09 2차 회의</a></li>
+<li><a href="https://github.com/pknu-wap/WABI-FE/wiki/%5BFE%5D-24%E2%80%9008%E2%80%9015-3%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98">[FE] 24-08-15 3차 회의</a></li>
   </ul>
 
 
