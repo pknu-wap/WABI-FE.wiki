@@ -1,5 +1,17 @@
 ## 깃 컨벤션
 
+### 깃 브랜칭
+Master(main) -> HotFix -> Release -> Develop -> Feature 5가지 브랜치로 구분하여 각각은 아래와 같은 기준으로 구분된다.
+
+- Master: 실제 운영되고 있는 서버에 적용되는 코드만을 관리하는 브랜치
+- HotFix: 실제 운영 중인 코드에서 버그가 발견되었을 경우 hotfix 브랜치에서 처리 후 Master로 합친다.
+- Release: 배포를 위해 최종적으로 버그 수정 등의 개발을 수행하는 브랜치로 성공 시 master로, 수정 필요 시 Develop으로 합친다.
+- Develop: 다음 출시 버전을 대비하여 개발 중인 코드를 관리하는 브랜치로 Release로 합친다.
+- Feature: 추가 기능을 개발하는 브랜치, Develop 보다 작은 단위로 추가 기능 개발 후 Develop으로 합친다.
+
+<img src="https://github.com/user-attachments/assets/17de615d-1c67-4de6-bca8-c3afddfef9d4" width="500"/>
+
+
 ### 작업 순서
 
 1. 프로젝트 작업 생성
