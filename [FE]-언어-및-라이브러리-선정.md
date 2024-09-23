@@ -11,7 +11,6 @@
 - Recoil
 - axios
 - styled component
-- css (bootstrap, mui)
 - jest
 
 ### **선정 이유**
